@@ -1,0 +1,6 @@
+tavily-python
+google-genai
+python-dotenv
+langchain-core
+langchain-openai
+fastapi
